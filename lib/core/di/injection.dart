@@ -36,7 +36,6 @@ import 'package:flutter_starter_app/core/platform/device_info_service.dart';
 import 'package:flutter_starter_app/core/storage/hive_service.dart';
 import 'package:flutter_starter_app/core/storage/prefs_service.dart';
 import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
-import 'package:flutter_starter_app/features/sample/sample_repository.dart';
 import 'package:flutter_starter_app/services/analytics/analytics_service.dart';
 import 'package:flutter_starter_app/services/background/background_task_service.dart';
 import 'package:flutter_starter_app/services/background/foreground_notification_service.dart';
@@ -83,13 +82,6 @@ Future<void> configureDependencies() async {
   // ─────────────────────────────────────────────────────────────────────────
   // Sample Feature (remove when adding your own features)
   // ─────────────────────────────────────────────────────────────────────────
-
-  getIt.registerLazySingleton<SampleRepository>(
-    () => SampleRepository(
-      dioClient: getIt<DioClient>(),
-      hiveService: getIt<HiveService>(),
-    ),
-  );
 
   // ─────────────────────────────────────────────────────────────────────────
   // Optional Services (can be removed if not needed)
