@@ -1,0 +1,50 @@
+# Lefthook - Git Hooks Manager
+# https://github.com/evilmartians/lefthook
+#
+# Install hooks: lefthook install
+# Run manually: lefthook run pre-commit
+#
+# CONVENTIONAL COMMIT MESSAGE FORMAT
+# <type>(<scope>): <subject>
+#
+# Types: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert
+#
+# Examples:
+#   feat: add login page
+#   fix(auth): resolve token refresh issue
+#   docs: update README
+#
+#
+# Pre-commit hook - runs before each commit
+pre-commit:
+  parallel: true
+  commands:
+    format-check:
+      glob: "*.dart"
+      run: dart format --output=none --set-exit-if-changed {staged_files}
+      fail_text: "Code is not formatted. Run 'dart format .' to fix."
+
+    analyze:
+      glob: "*.dart"
+      run: flutter analyze --no-fatal-infos
+      fail_text: "Static analysis found issues. Fix them before committing."
+
+# Pre-push hook - runs before pushing to remote
+pre-push:
+  parallel: true
+  commands:
+    test:
+      run: flutter test --no-pub
+      fail_text: "Tests failed. Fix them before pushing."
+
+    analyze-strict:
+      run: flutter analyze
+      fail_text: "Static analysis found issues. Fix them before pushing."
+
+# Commit message hook - validates commit message format
+# Uses a Dart script for cross-platform compatibility
+commit-msg:
+  commands:
+    conventional-commit:
+      run: dart run scripts/check_commit_msg.dart {1}
+      fail_text: "Invalid commit message format. Use: <type>(<scope>): <subject>"

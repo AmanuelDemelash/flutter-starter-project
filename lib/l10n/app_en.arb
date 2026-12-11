@@ -1,0 +1,65 @@
+{
+  "@@locale": "en",
+  "appTitle": "2F Starter",
+  "@appTitle": { "description": "The application title" },
+
+  "login": "Login",
+  "@login": { "description": "Login button text" },
+
+  "logout": "Logout",
+  "@logout": { "description": "Logout button text" },
+
+  "email": "Email",
+  "@email": { "description": "Email input label" },
+
+  "password": "Password",
+  "@password": { "description": "Password input label" },
+
+  "home": "Home",
+  "@home": { "description": "Home tab label" },
+
+  "profile": "Profile",
+  "@profile": { "description": "Profile tab label" },
+
+  "dashboard": "Dashboard",
+  "@dashboard": { "description": "Dashboard tab label" },
+
+  "settings": "Settings",
+  "@settings": { "description": "Settings label" },
+
+  "retry": "Retry",
+  "@retry": { "description": "Retry button text" },
+
+  "cancel": "Cancel",
+  "@cancel": { "description": "Cancel button text" },
+
+  "confirm": "Confirm",
+  "@confirm": { "description": "Confirm button text" },
+
+  "ok": "OK",
+  "@ok": { "description": "OK button text" },
+
+  "error": "Error",
+  "@error": { "description": "Generic error title" },
+
+  "noInternet": "No internet connection",
+  "@noInternet": { "description": "No internet message" },
+
+  "somethingWentWrong": "Something went wrong",
+  "@somethingWentWrong": { "description": "Generic error message" },
+
+  "noData": "No data available",
+  "@noData": { "description": "Empty state message" },
+
+  "loading": "Loading...",
+  "@loading": { "description": "Loading text" },
+
+  "updateAvailable": "Update Available",
+  "@updateAvailable": { "description": "Force update dialog title" },
+
+  "updateMessage": "A new version of the app is available. Please update to continue.",
+  "@updateMessage": { "description": "Force update dialog message" },
+
+  "updateNow": "Update Now",
+  "@updateNow": { "description": "Force update button text" }
+}
