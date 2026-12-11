@@ -1,6 +1,6 @@
-# 2F Capital Flutter Starter Project — Cursor Prompt
+# Flutter Starter App — Cursor Prompt
 
-This document is a **copy-paste prompt for Cursor** to generate a **production-ready, modular Flutter starter project** for 2F Capital. Every developer can use this starter; any feature (analytics, background tasks, SSO, push, etc.) can be removed without breaking the rest.
+This document is a **copy-paste prompt for Cursor** to generate a **production-ready, modular Flutter starter app**. Every developer can use this starter; any feature (analytics, background tasks, SSO, push, etc.) can be removed without breaking the rest.
 
 ---
 
@@ -16,7 +16,7 @@ This document is a **copy-paste prompt for Cursor** to generate a **production-r
 ## Copy-paste prompt for Cursor
 
 ```markdown
-You are an expert Flutter engineer. Create a **production-ready Flutter starter project** for 2F Capital. This starter will be used by every developer. The project must be **modular**: any feature can be removed without breaking the rest of the codebase.
+You are an expert Flutter engineer. Create a **production-ready Flutter starter app**. This starter will be used by every developer. The project must be **modular**: any feature can be removed without breaking the rest of the codebase.
 
 ---
 
@@ -136,8 +136,8 @@ integration_test/
 Include these packages. Use compatible versions (SDK >=3.3.0 <4.0.0). Run `flutter pub get` after adding.
 
 ```yaml
-name: twof_starter_flutter
-description: 2F Capital Flutter starter project
+name: flutter_starter_app
+description: Flutter starter app
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -441,7 +441,7 @@ Register all core services (logger, env, secure storage, prefs, hive, network in
 
 ## Notes
 
-- This prompt aligns with 2F Capital’s production apps (e.g. ride-plus, fetroader): flavors, SSO URLs, WebView SSO, get_it, BLoC, Dio, Hive, Firebase, permissions, background service.
+- This prompt aligns with production Flutter apps: flavors, SSO URLs, WebView SSO, get_it, BLoC, Dio, Hive, Firebase, permissions, background service.
 - For **Flutter analysis**: the included rules enforce const usage, final locals, trailing commas, package imports, and strict inference; CI runs `flutter analyze` before merge.
 - For **GitHub runners**: the workflow runs on every PR and push to main; no merge until format and analyze pass and tests pass.
 - When adding new packages to the starter, add them to this prompt and to `pubspec.yaml` in the prompt section.

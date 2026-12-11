@@ -32,8 +32,8 @@ library;
 
 import 'dart:async';
 
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 import 'package:web_socket_channel/io.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 

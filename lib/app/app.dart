@@ -13,14 +13,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 // import 'package:flutter_bloc/flutter_bloc.dart'; // Uncomment when adding BLoCs
 
-import 'package:twof_starter_flutter/app/router.dart';
-import 'package:twof_starter_flutter/app/theme/app_theme.dart';
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/l10n/app_localizations.dart';
-import 'package:twof_starter_flutter/services/analytics/analytics_service.dart';
-import 'package:twof_starter_flutter/shared/services/snackbar_service.dart';
-import 'package:twof_starter_flutter/shared/widgets/connectivity_banner.dart';
+import 'package:flutter_starter_app/app/router.dart';
+import 'package:flutter_starter_app/app/theme/app_theme.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/l10n/app_localizations.dart';
+import 'package:flutter_starter_app/services/analytics/analytics_service.dart';
+import 'package:flutter_starter_app/shared/services/snackbar_service.dart';
+import 'package:flutter_starter_app/shared/widgets/connectivity_banner.dart';
 
 /// Root application widget.
 class App extends StatelessWidget {

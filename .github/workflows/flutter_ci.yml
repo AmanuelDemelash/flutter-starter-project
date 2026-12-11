@@ -1,4 +1,4 @@
-# 2F Capital Flutter CI
+# Flutter Starter App CI
 # Runs on PR and push to main: format check, analyze, test
 # PRs cannot be merged until this passes
 

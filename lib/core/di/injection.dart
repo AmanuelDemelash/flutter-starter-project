@@ -27,25 +27,23 @@
 /// 4. Remove initialization from main.dart (if any)
 library;
 
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/network/dio_client.dart';
+import 'package:flutter_starter_app/core/network/network_info.dart';
+import 'package:flutter_starter_app/core/network/web_socket_service.dart';
+import 'package:flutter_starter_app/core/permissions/permission_service.dart';
+import 'package:flutter_starter_app/core/platform/device_info_service.dart';
+import 'package:flutter_starter_app/core/storage/hive_service.dart';
+import 'package:flutter_starter_app/core/storage/prefs_service.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
+import 'package:flutter_starter_app/features/sample/sample_repository.dart';
+import 'package:flutter_starter_app/services/analytics/analytics_service.dart';
+import 'package:flutter_starter_app/services/background/background_task_service.dart';
+import 'package:flutter_starter_app/services/background/foreground_notification_service.dart';
+import 'package:flutter_starter_app/services/crash/crash_service.dart';
+import 'package:flutter_starter_app/services/force_update/force_update_service.dart';
+import 'package:flutter_starter_app/services/push/push_notification_service.dart';
 import 'package:get_it/get_it.dart';
-
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/network/dio_client.dart';
-import 'package:twof_starter_flutter/core/network/network_info.dart';
-import 'package:twof_starter_flutter/core/network/web_socket_service.dart';
-import 'package:twof_starter_flutter/core/permissions/permission_service.dart';
-import 'package:twof_starter_flutter/core/platform/device_info_service.dart';
-import 'package:twof_starter_flutter/core/storage/hive_service.dart';
-import 'package:twof_starter_flutter/core/storage/prefs_service.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
-import 'package:twof_starter_flutter/features/sample/sample_repository.dart';
-import 'package:twof_starter_flutter/services/analytics/analytics_service.dart';
-import 'package:twof_starter_flutter/services/background/background_task_service.dart';
-import 'package:twof_starter_flutter/services/background/foreground_notification_service.dart';
-import 'package:twof_starter_flutter/services/crash/crash_service.dart';
-import 'package:twof_starter_flutter/services/force_update/force_update_service.dart';
-import 'package:twof_starter_flutter/services/push/push_notification_service.dart';
-import 'package:twof_starter_flutter/services/sso/sso_service.dart';
 
 /// Global GetIt instance
 final GetIt getIt = GetIt.instance;
@@ -105,9 +103,6 @@ Future<void> configureDependencies() async {
 
   // Background Services - Remove if not using background tasks
   _registerBackgroundServices();
-
-  // SSO Service - Remove if not using company SSO
-  _registerSsoService();
 }
 
 /// Register Firebase-related services.
@@ -128,14 +123,6 @@ void _registerBackgroundServices() {
   );
   getIt.registerLazySingleton<ForegroundNotificationService>(
     ForegroundNotificationService.new,
-  );
-}
-
-/// Register SSO service.
-/// To remove: Delete this method call and related imports.
-void _registerSsoService() {
-  getIt.registerLazySingleton<SsoService>(
-    () => SsoServiceImpl(getIt<SecureStorageService>()),
   );
 }
 

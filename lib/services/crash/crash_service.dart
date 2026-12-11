@@ -37,7 +37,7 @@ library;
 import 'package:firebase_crashlytics/firebase_crashlytics.dart';
 import 'package:flutter/foundation.dart';
 
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Service for crash reporting and error tracking.
 class CrashService {

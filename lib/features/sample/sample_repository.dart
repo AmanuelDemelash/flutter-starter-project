@@ -28,12 +28,12 @@
 /// 4. Register in injection.dart
 library;
 
-import 'package:twof_starter_flutter/core/error/result.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/network/api_response.dart';
-import 'package:twof_starter_flutter/core/network/dio_client.dart';
-import 'package:twof_starter_flutter/core/network/pagination.dart';
-import 'package:twof_starter_flutter/core/storage/hive_service.dart';
+import 'package:flutter_starter_app/core/error/result.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/network/api_response.dart';
+import 'package:flutter_starter_app/core/network/dio_client.dart';
+import 'package:flutter_starter_app/core/network/pagination.dart';
+import 'package:flutter_starter_app/core/storage/hive_service.dart';
 
 /// A sample data model.
 class SampleItem {

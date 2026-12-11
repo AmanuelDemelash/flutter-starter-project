@@ -1,4 +1,4 @@
-package com.example.twof_starter_flutter
+package com.example.flutter_starter_app
 
 import io.flutter.embedding.android.FlutterActivity
 

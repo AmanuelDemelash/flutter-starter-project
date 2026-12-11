@@ -1,5 +1,5 @@
-name: twof_starter_flutter
-description: 2F Capital Flutter starter project - production-ready, modular architecture
+name: flutter_starter_app
+description: Flutter starter app - production-ready, modular architecture
 publish_to: 'none'
 version: 1.0.0+1
 
@@ -62,11 +62,9 @@ dependencies:
   jwt_decoder: ^2.0.1
   dartz: ^0.10.1
   flutter_dotenv: ^5.2.1
-  app_links: ^6.3.2
   path_provider: ^2.1.4
   path: ^1.9.0
   webview_flutter: ^4.13.0
-  flutter_inappwebview: ^6.1.5
 
   # Localization
   flutter_localizations:

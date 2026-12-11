@@ -37,8 +37,8 @@ library;
 
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'package:twof_starter_flutter/core/network/pagination.dart';
-import 'package:twof_starter_flutter/features/sample/sample_repository.dart';
+import 'package:flutter_starter_app/core/network/pagination.dart';
+import 'package:flutter_starter_app/features/sample/sample_repository.dart';
 
 /// Cubit for managing a paginated list of SampleItems.
 class SampleCubit extends Cubit<PaginatedState<SampleItem>> {

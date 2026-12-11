@@ -22,8 +22,8 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/core/network/network_info.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/core/network/network_info.dart';
 
 /// Banner that shows when device is offline.
 class ConnectivityBanner extends StatefulWidget {

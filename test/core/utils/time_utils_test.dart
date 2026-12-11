@@ -1,5 +1,5 @@
+import 'package:flutter_starter_app/core/utils/time_utils.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:twof_starter_flutter/core/utils/time_utils.dart';
 
 void main() {
   group('TimeUtils', () {

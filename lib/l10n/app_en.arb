@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "2F Starter",
+  "appTitle": "Flutter Starter App",
   "@appTitle": { "description": "The application title" },
 
   "login": "Login",

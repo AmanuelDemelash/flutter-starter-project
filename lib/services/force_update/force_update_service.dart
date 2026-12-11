@@ -30,9 +30,9 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:twof_starter_flutter/app/router.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/platform/device_info_service.dart';
+import 'package:flutter_starter_app/app/router.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/platform/device_info_service.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 /// Service to check and enforce app updates.

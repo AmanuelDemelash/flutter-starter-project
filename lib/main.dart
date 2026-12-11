@@ -1,4 +1,4 @@
-/// 2F Capital Flutter Starter
+/// Flutter Starter App
 ///
 /// Production-ready Flutter starter project with modular architecture.
 ///
@@ -24,19 +24,18 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:flutter_starter_app/app/app.dart';
+import 'package:flutter_starter_app/core/config/environment.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/platform/device_info_service.dart';
+import 'package:flutter_starter_app/core/storage/hive_service.dart';
+import 'package:flutter_starter_app/core/utils/app_lifecycle_observer.dart';
+import 'package:flutter_starter_app/services/background/background_task_service.dart';
+import 'package:flutter_starter_app/services/crash/crash_service.dart';
+import 'package:flutter_starter_app/services/push/push_notification_service.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-
-import 'package:twof_starter_flutter/app/app.dart';
-import 'package:twof_starter_flutter/core/config/environment.dart';
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/platform/device_info_service.dart';
-import 'package:twof_starter_flutter/core/storage/hive_service.dart';
-import 'package:twof_starter_flutter/core/utils/app_lifecycle_observer.dart';
-import 'package:twof_starter_flutter/services/background/background_task_service.dart';
-import 'package:twof_starter_flutter/services/crash/crash_service.dart';
-import 'package:twof_starter_flutter/services/push/push_notification_service.dart';
 
 /// Main entry point
 void main() async {

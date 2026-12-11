@@ -9,7 +9,7 @@ class AppLocalizationsAm extends AppLocalizations {
   AppLocalizationsAm([String locale = 'am']) : super(locale);
 
   @override
-  String get appTitle => '2F Starter';
+  String get appTitle => 'Flutter Starter App';
 
   @override
   String get login => 'ግባ';

@@ -1,6 +1,6 @@
-# 2F Capital Flutter Starter
+# Flutter Starter App
 
-A **production-ready, modular Flutter starter project** for 2F Capital. This starter provides a solid foundation with best practices, clean architecture, and commonly needed features that can be selectively enabled or removed.
+A **production-ready, modular Flutter starter app**. This starter provides a solid foundation with best practices, clean architecture, and commonly needed features that can be selectively enabled or removed.
 
 ## Features
 
@@ -13,7 +13,6 @@ A **production-ready, modular Flutter starter project** for 2F Capital. This sta
 - **Background tasks** (WorkManager + flutter_background_service)
 - **Secure storage** (flutter_secure_storage, Hive, SharedPreferences)
 - **Permission handling** (modern, centralized)
-- **SSO support** (WebView + deep links)
 - **WebSocket** for real-time updates
 - **Environment configuration** (JSON + dotenv, flavors)
 - **Localization** (i18n with ARB files, English + Amharic)
@@ -172,8 +171,7 @@ lib/
 │   ├── background/        # Background tasks
 │   ├── crash/             # Firebase Crashlytics
 │   ├── force_update/      # App version check
-│   ├── push/              # Push notifications
-│   └── sso/               # SSO authentication
+│   └── push/              # Push notifications
 ├── shared/                # Shared widgets and extensions
 │   ├── extensions/        # Dart/Flutter extensions
 │   ├── services/          # Global snackbar/dialog service
@@ -197,12 +195,6 @@ This starter is modular - you can remove features you don't need:
 
 1. Delete `lib/services/background/`
 2. Remove from `pubspec.yaml`: `workmanager`, `flutter_background_service`
-3. Remove registrations from `lib/core/di/injection.dart`
-
-### Remove SSO
-
-1. Delete `lib/services/sso/`
-2. Remove from `pubspec.yaml`: `flutter_inappwebview`, `app_links`
 3. Remove registrations from `lib/core/di/injection.dart`
 
 ### Remove WebSocket
@@ -308,7 +300,7 @@ static const Color primaryColor = Color(0xFF2563EB);
 
 ### Update Flavor URLs
 
-Edit `lib/core/config/flavor_config.dart` with your API URLs, SSO URLs, etc.
+Edit `lib/core/config/flavor_config.dart` with your API URLs, WebSocket URLs, etc.
 
 ### Add New Feature
 
@@ -327,4 +319,4 @@ Edit `lib/core/config/flavor_config.dart` with your API URLs, SSO URLs, etc.
 
 ## License
 
-This project is proprietary to 2F Capital.
+This project is licensed under the MIT License.

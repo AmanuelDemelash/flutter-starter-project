@@ -32,8 +32,8 @@
 /// 3. Remove BackgroundTaskService registration from injection.dart
 library;
 
-import 'package:twof_starter_flutter/core/constants/app_constants.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/constants/app_constants.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 import 'package:workmanager/workmanager.dart';
 
 /// Service for managing background tasks with WorkManager.

@@ -37,9 +37,6 @@ class EnvKeys {
   // Feature Flags
   // ─────────────────────────────────────────────────────────────────────────
 
-  /// Enable SSO feature
-  static const String featureFlagSso = 'FEATURE_FLAG_SSO';
-
   /// Enable analytics feature
   static const String featureFlagAnalytics = 'FEATURE_FLAG_ANALYTICS';
 

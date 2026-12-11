@@ -101,7 +101,7 @@ abstract class AppLocalizations {
   /// The application title
   ///
   /// In en, this message translates to:
-  /// **'2F Starter'**
+  /// **'Flutter Starter App'**
   String get appTitle;
 
   /// Login button text

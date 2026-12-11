@@ -32,7 +32,7 @@ library;
 
 import 'package:firebase_analytics/firebase_analytics.dart';
 
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Service for tracking analytics events.
 class AnalyticsService {

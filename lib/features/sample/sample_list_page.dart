@@ -24,11 +24,11 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
-import 'package:twof_starter_flutter/core/network/pagination.dart';
-import 'package:twof_starter_flutter/features/sample/sample_cubit.dart';
-import 'package:twof_starter_flutter/features/sample/sample_repository.dart';
-import 'package:twof_starter_flutter/shared/widgets/error_view.dart';
-import 'package:twof_starter_flutter/shared/widgets/loading_overlay.dart';
+import 'package:flutter_starter_app/core/network/pagination.dart';
+import 'package:flutter_starter_app/features/sample/sample_cubit.dart';
+import 'package:flutter_starter_app/features/sample/sample_repository.dart';
+import 'package:flutter_starter_app/shared/widgets/error_view.dart';
+import 'package:flutter_starter_app/shared/widgets/loading_overlay.dart';
 
 /// Paginated list page with all common states handled.
 class SampleListPage extends StatelessWidget {

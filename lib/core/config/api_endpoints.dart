@@ -30,16 +30,6 @@ class ApiEndpoints {
   static const String register = '/auth/register';
 
   // ─────────────────────────────────────────────────────────────────────────
-  // SSO
-  // ─────────────────────────────────────────────────────────────────────────
-
-  /// SSO token exchange endpoint
-  static const String ssoToken = '/sso/token';
-
-  /// SSO authorize endpoint
-  static const String ssoAuthorize = '/sso/authorize';
-
-  // ─────────────────────────────────────────────────────────────────────────
   // User / Profile
   // ─────────────────────────────────────────────────────────────────────────
 
@@ -68,8 +58,6 @@ class ApiEndpoints {
     login,
     register,
     refreshToken,
-    ssoToken,
-    ssoAuthorize,
   ];
 
   /// Check if a path should skip authentication

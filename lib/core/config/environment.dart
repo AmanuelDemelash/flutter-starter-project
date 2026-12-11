@@ -21,7 +21,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
 
 /// Environment configuration loaded from JSON and dotenv files.
 class Environment {
@@ -32,7 +32,6 @@ class Environment {
   static late int timeoutMs;
 
   // Feature flags
-  static late bool featureFlagSso;
   static late bool featureFlagAnalytics;
   static late bool featureFlagPush;
   static late bool featureFlagBackgroundTasks;
@@ -66,7 +65,6 @@ class Environment {
           30000;
 
       // Feature flags
-      featureFlagSso = _parseBool(json['FEATURE_FLAG_SSO']) ?? true;
       featureFlagAnalytics = _parseBool(json['FEATURE_FLAG_ANALYTICS']) ?? true;
       featureFlagPush = _parseBool(json['FEATURE_FLAG_PUSH']) ?? true;
       featureFlagBackgroundTasks =
@@ -76,7 +74,6 @@ class Environment {
       baseUrl = dotenv.env['API_BASE_URL'] ?? '';
       enableLogging = _parseBool(dotenv.env['ENABLE_LOGGING']) ?? true;
       timeoutMs = _parseInt(dotenv.env['TIMEOUT_MS']) ?? 30000;
-      featureFlagSso = true;
       featureFlagAnalytics = true;
       featureFlagPush = true;
       featureFlagBackgroundTasks = true;

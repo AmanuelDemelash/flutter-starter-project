@@ -5,13 +5,12 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_starter_app/app/router.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/core/platform/device_info_service.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
 import 'package:go_router/go_router.dart';
-
-import 'package:twof_starter_flutter/app/router.dart';
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/core/platform/device_info_service.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
 
 /// Home page widget.
 class HomePage extends StatefulWidget {

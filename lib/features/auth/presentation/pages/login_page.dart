@@ -1,16 +1,13 @@
 /// Login Page
 ///
-/// Authentication screen with email/password and SSO options.
+/// Authentication screen with email/password login.
 library;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_starter_app/app/router.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
 import 'package:go_router/go_router.dart';
-
-import 'package:twof_starter_flutter/app/router.dart';
-import 'package:twof_starter_flutter/core/config/environment.dart';
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
-import 'package:twof_starter_flutter/services/sso/sso_service.dart';
 
 /// Login page widget.
 class LoginPage extends StatefulWidget {
@@ -54,45 +51,6 @@ class _LoginPageState extends State<LoginPage> {
       if (mounted) {
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(content: Text('Login failed: $e')),
-        );
-      }
-    } finally {
-      if (mounted) {
-        setState(() => _isLoading = false);
-      }
-    }
-  }
-
-  Future<void> _handleSsoLogin() async {
-    if (!Environment.featureFlagSso) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('SSO is not enabled')),
-      );
-      return;
-    }
-
-    setState(() => _isLoading = true);
-
-    try {
-      final token = await getIt<SsoService>().signIn();
-
-      if (token != null) {
-        await getIt<SecureStorageService>().saveAccessToken(token);
-
-        if (mounted) {
-          context.go(AppRouter.home);
-        }
-      } else {
-        if (mounted) {
-          ScaffoldMessenger.of(context).showSnackBar(
-            const SnackBar(content: Text('SSO login cancelled')),
-          );
-        }
-      }
-    } catch (e) {
-      if (mounted) {
-        ScaffoldMessenger.of(context).showSnackBar(
-          SnackBar(content: Text('SSO login failed: $e')),
         );
       }
     } finally {
@@ -212,34 +170,6 @@ class _LoginPageState extends State<LoginPage> {
                           )
                         : const Text('Sign In'),
                   ),
-                  const SizedBox(height: 16),
-
-                  // Divider
-                  Row(
-                    children: [
-                      const Expanded(child: Divider()),
-                      Padding(
-                        padding: const EdgeInsets.symmetric(horizontal: 16),
-                        child: Text(
-                          'OR',
-                          style: TextStyle(
-                            color:
-                                Theme.of(context).colorScheme.onSurfaceVariant,
-                          ),
-                        ),
-                      ),
-                      const Expanded(child: Divider()),
-                    ],
-                  ),
-                  const SizedBox(height: 16),
-
-                  // SSO Login button
-                  if (Environment.featureFlagSso)
-                    OutlinedButton.icon(
-                      onPressed: _isLoading ? null : _handleSsoLogin,
-                      icon: const Icon(Icons.login),
-                      label: const Text('Sign in with SSO'),
-                    ),
                 ],
               ),
             ),

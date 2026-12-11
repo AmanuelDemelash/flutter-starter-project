@@ -18,7 +18,7 @@ class AppConstants {
   // ─────────────────────────────────────────────────────────────────────────
 
   /// Application name
-  static const String appName = '2F Starter';
+  static const String appName = 'Flutter Starter App';
 
   /// Support email
   static const String supportEmail = 'support@example.com';
@@ -108,7 +108,7 @@ class AppConstants {
   // ─────────────────────────────────────────────────────────────────────────
 
   /// Sync task identifier
-  static const String syncTaskId = 'com.twof.starter.sync';
+  static const String syncTaskId = 'com.example.flutter_starter_app.sync';
 
   /// Background sync interval
   static const Duration backgroundSyncInterval = Duration(hours: 6);

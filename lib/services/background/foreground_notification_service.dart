@@ -35,7 +35,7 @@ import 'dart:ui';
 
 import 'package:flutter_background_service/flutter_background_service.dart';
 
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Service for managing foreground services.
 class ForegroundNotificationService {
@@ -58,7 +58,7 @@ class ForegroundNotificationService {
         autoStart: false,
         isForegroundMode: true,
         notificationChannelId: 'foreground_service',
-        initialNotificationTitle: '2F App',
+        initialNotificationTitle: 'Flutter Starter App',
         initialNotificationContent: 'Running in background',
         foregroundServiceNotificationId: 888,
       ),
@@ -135,7 +135,7 @@ Future<void> onStart(ServiceInstance service) async {
     // Update notification (Android only)
     if (service is AndroidServiceInstance) {
       service.setForegroundNotificationInfo(
-        title: '2F App',
+        title: 'Flutter Starter App',
         content: 'Last update: ${DateTime.now()}',
       );
     }

@@ -2,7 +2,6 @@
   "API_BASE_URL": "https://api.staging.example.com",
   "ENABLE_LOGGING": "true",
   "TIMEOUT_MS": "30000",
-  "FEATURE_FLAG_SSO": "true",
   "FEATURE_FLAG_ANALYTICS": "true",
   "FEATURE_FLAG_PUSH": "true",
   "FEATURE_FLAG_BACKGROUND_TASKS": "true"

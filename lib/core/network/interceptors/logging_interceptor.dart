@@ -21,7 +21,7 @@ library;
 
 import 'package:dio/dio.dart';
 
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Interceptor for logging HTTP requests and responses.
 class LoggingInterceptor extends Interceptor {

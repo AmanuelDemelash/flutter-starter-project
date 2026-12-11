@@ -37,8 +37,8 @@ import 'dart:async';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/permissions/permission_service.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/permissions/permission_service.dart';
 
 /// Service for handling push notifications.
 class PushNotificationService {

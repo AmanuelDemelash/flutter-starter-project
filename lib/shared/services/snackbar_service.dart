@@ -34,7 +34,7 @@ library;
 
 import 'package:flutter/material.dart';
 
-import 'package:twof_starter_flutter/app/router.dart';
+import 'package:flutter_starter_app/app/router.dart';
 
 /// Global snackbar service - no BuildContext needed.
 class SnackbarService {

@@ -1,7 +1,7 @@
 /// Flavor Configuration
 ///
 /// Manages app flavors (dev, staging, prod) with environment-specific values.
-/// Includes SSO URLs, API base URLs, and other flavor-dependent configuration.
+/// Includes API base URLs, WebSocket URLs, and other flavor-dependent configuration.
 ///
 /// ## Usage:
 /// ```dart
@@ -10,7 +10,6 @@
 ///
 /// // Access values
 /// final baseUrl = FlavorConfig.values.baseUrl;
-/// final ssoUrl = FlavorConfig.values.ssoUrl;
 /// ```
 library;
 
@@ -35,13 +34,13 @@ class FlavorConfig {
   static String get appTitle {
     switch (appFlavor) {
       case Flavor.dev:
-        return '2F App (Dev)';
+        return 'Flutter Starter App (Dev)';
       case Flavor.staging:
-        return '2F App (Staging)';
+        return 'Flutter Starter App (Staging)';
       case Flavor.prod:
-        return '2F App';
+        return 'Flutter Starter App';
       case null:
-        return '2F App';
+        return 'Flutter Starter App';
     }
   }
 
@@ -54,41 +53,14 @@ class FlavorConfig {
     Flavor.dev: const FlavorValues(
       baseUrl: 'https://api.dev.example.com/',
       webSocketUrl: 'wss://api.dev.example.com/ws',
-      ssoUrl:
-          'https://sso.dev.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code',
-      logoutUrl:
-          'https://sso.dev.example.com/logout?post_logout_redirect_uri=yourapp://logout',
-      ssoRegister:
-          'https://sso.dev.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code&prompt=register',
-      editProfileUrl:
-          'https://sso.dev.example.com/edit-profile?redirect_uri=yourapp://profile',
-      profilePictureBaseUrl: 'https://sso.dev.example.com/assets/profile/',
     ),
     Flavor.staging: const FlavorValues(
       baseUrl: 'https://api.staging.example.com/',
       webSocketUrl: 'wss://api.staging.example.com/ws',
-      ssoUrl:
-          'https://sso.staging.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code',
-      logoutUrl:
-          'https://sso.staging.example.com/logout?post_logout_redirect_uri=yourapp://logout',
-      ssoRegister:
-          'https://sso.staging.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code&prompt=register',
-      editProfileUrl:
-          'https://sso.staging.example.com/edit-profile?redirect_uri=yourapp://profile',
-      profilePictureBaseUrl: 'https://sso.staging.example.com/assets/profile/',
     ),
     Flavor.prod: const FlavorValues(
       baseUrl: 'https://api.example.com/',
       webSocketUrl: 'wss://api.example.com/ws',
-      ssoUrl:
-          'https://sso.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code',
-      logoutUrl:
-          'https://sso.example.com/logout?post_logout_redirect_uri=yourapp://logout',
-      ssoRegister:
-          'https://sso.example.com/oauth/authorize?client_id=YOUR_CLIENT_ID&redirect_uri=yourapp://auth&scope=openid&response_type=code&prompt=register',
-      editProfileUrl:
-          'https://sso.example.com/edit-profile?redirect_uri=yourapp://profile',
-      profilePictureBaseUrl: 'https://sso.example.com/assets/profile/',
     ),
   };
 }
@@ -98,22 +70,12 @@ class FlavorValues {
   const FlavorValues({
     required this.baseUrl,
     required this.webSocketUrl,
-    required this.ssoUrl,
-    required this.logoutUrl,
-    required this.ssoRegister,
-    required this.editProfileUrl,
-    required this.profilePictureBaseUrl,
   });
 
   /// Factory for unknown/default flavor
   factory FlavorValues.unknown() => const FlavorValues(
         baseUrl: '',
         webSocketUrl: '',
-        ssoUrl: '',
-        logoutUrl: '',
-        ssoRegister: '',
-        editProfileUrl: '',
-        profilePictureBaseUrl: '',
       );
 
   /// API base URL
@@ -121,19 +83,4 @@ class FlavorValues {
 
   /// WebSocket URL
   final String webSocketUrl;
-
-  /// SSO authorization URL (login)
-  final String ssoUrl;
-
-  /// SSO logout URL
-  final String logoutUrl;
-
-  /// SSO registration URL
-  final String ssoRegister;
-
-  /// SSO edit profile URL
-  final String editProfileUrl;
-
-  /// Base URL for profile pictures
-  final String profilePictureBaseUrl;
 }

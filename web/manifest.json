@@ -1,6 +1,6 @@
 {
-    "name": "twof_starter_flutter",
-    "short_name": "twof_starter_flutter",
+    "name": "Flutter Starter App",
+    "short_name": "Flutter Starter App",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

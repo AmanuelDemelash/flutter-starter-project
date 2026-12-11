@@ -15,9 +15,9 @@ library;
 
 import 'package:dio/dio.dart';
 
-import 'package:twof_starter_flutter/core/config/api_endpoints.dart';
-import 'package:twof_starter_flutter/core/logging/app_logger.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
+import 'package:flutter_starter_app/core/config/api_endpoints.dart';
+import 'package:flutter_starter_app/core/logging/app_logger.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
 
 /// Interceptor for handling authentication tokens.
 class AuthInterceptor extends Interceptor {

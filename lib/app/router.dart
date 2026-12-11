@@ -22,13 +22,12 @@
 library;
 
 import 'package:flutter/material.dart';
+import 'package:flutter_starter_app/core/di/injection.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
+import 'package:flutter_starter_app/features/auth/presentation/pages/login_page.dart';
+import 'package:flutter_starter_app/features/auth/presentation/pages/splash_page.dart';
+import 'package:flutter_starter_app/features/home/presentation/pages/home_page.dart';
 import 'package:go_router/go_router.dart';
-
-import 'package:twof_starter_flutter/core/di/injection.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
-import 'package:twof_starter_flutter/features/auth/presentation/pages/login_page.dart';
-import 'package:twof_starter_flutter/features/auth/presentation/pages/splash_page.dart';
-import 'package:twof_starter_flutter/features/home/presentation/pages/home_page.dart';
 
 /// App router configuration.
 class AppRouter {

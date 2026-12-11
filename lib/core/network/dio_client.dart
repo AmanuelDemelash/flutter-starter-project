@@ -33,14 +33,14 @@ library;
 
 import 'package:dio/dio.dart';
 
-import 'package:twof_starter_flutter/core/config/environment.dart';
-import 'package:twof_starter_flutter/core/config/flavor_config.dart';
-import 'package:twof_starter_flutter/core/constants/app_constants.dart';
-import 'package:twof_starter_flutter/core/network/interceptors/auth_interceptor.dart';
-import 'package:twof_starter_flutter/core/network/interceptors/error_interceptor.dart';
-import 'package:twof_starter_flutter/core/network/interceptors/logging_interceptor.dart';
-import 'package:twof_starter_flutter/core/network/interceptors/retry_interceptor.dart';
-import 'package:twof_starter_flutter/core/storage/secure_storage_service.dart';
+import 'package:flutter_starter_app/core/config/environment.dart';
+import 'package:flutter_starter_app/core/config/flavor_config.dart';
+import 'package:flutter_starter_app/core/constants/app_constants.dart';
+import 'package:flutter_starter_app/core/network/interceptors/auth_interceptor.dart';
+import 'package:flutter_starter_app/core/network/interceptors/error_interceptor.dart';
+import 'package:flutter_starter_app/core/network/interceptors/logging_interceptor.dart';
+import 'package:flutter_starter_app/core/network/interceptors/retry_interceptor.dart';
+import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
 
 /// HTTP client wrapper with authentication and error handling.
 class DioClient {
