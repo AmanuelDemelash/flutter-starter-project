@@ -102,7 +102,8 @@ class ErrorInterceptor extends Interceptor {
 
     switch (statusCode) {
       case 400:
-        message = _extractServerMessage(err) ??
+        message =
+            _extractServerMessage(err) ??
             'Bad request. Please check your input.';
         break;
       case 401:
@@ -115,11 +116,13 @@ class ErrorInterceptor extends Interceptor {
         message = 'The requested resource was not found.';
         break;
       case 409:
-        message = _extractServerMessage(err) ??
+        message =
+            _extractServerMessage(err) ??
             'Conflict. The resource already exists.';
         break;
       case 422:
-        message = _extractServerMessage(err) ??
+        message =
+            _extractServerMessage(err) ??
             'Validation failed. Please check your input.';
         break;
       case 429:

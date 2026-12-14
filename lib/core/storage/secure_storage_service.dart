@@ -29,7 +29,7 @@ import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 /// Service for secure encrypted storage of sensitive data.
 class SecureStorageService {
   SecureStorageService({FlutterSecureStorage? storage})
-      : _storage = storage ?? const FlutterSecureStorage();
+    : _storage = storage ?? const FlutterSecureStorage();
 
   final FlutterSecureStorage _storage;
 
@@ -116,10 +116,7 @@ class SecureStorageService {
 
   /// Clear all tokens (useful for logout)
   Future<void> clearTokens() async {
-    await Future.wait([
-      deleteAccessToken(),
-      deleteRefreshToken(),
-    ]);
+    await Future.wait([deleteAccessToken(), deleteRefreshToken()]);
   }
 
   /// Clear all secure storage data

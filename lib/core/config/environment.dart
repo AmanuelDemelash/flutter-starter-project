@@ -57,10 +57,12 @@ class Environment {
 
       baseUrl =
           json['API_BASE_URL'] as String? ?? dotenv.env['API_BASE_URL'] ?? '';
-      enableLogging = _parseBool(json['ENABLE_LOGGING']) ??
+      enableLogging =
+          _parseBool(json['ENABLE_LOGGING']) ??
           _parseBool(dotenv.env['ENABLE_LOGGING']) ??
           true;
-      timeoutMs = _parseInt(json['TIMEOUT_MS']) ??
+      timeoutMs =
+          _parseInt(json['TIMEOUT_MS']) ??
           _parseInt(dotenv.env['TIMEOUT_MS']) ??
           30000;
 

@@ -53,14 +53,17 @@ Future<void> configureDependencies() async {
   // ─────────────────────────────────────────────────────────────────────────
   // Core Services (always registered)
   // ─────────────────────────────────────────────────────────────────────────
-
+  // CONNECTIVIY BLOC
+  getIt.registerLazySingleton<ConnectivityBloc>(ConnectivityBloc.new);
+  // LANGUAGE BLOC
+  getIt.registerLazySingleton<LanguageBloc>(LanguageBloc.new);
+  // THEME BLOC
+  getIt.registerLazySingleton<ThemeBloc>(ThemeBloc.new);
   // Logger
   getIt.registerLazySingleton<AppLogger>(AppLogger.new);
 
   // Storage
-  getIt.registerLazySingleton<SecureStorageService>(
-    SecureStorageService.new,
-  );
+  getIt.registerLazySingleton<SecureStorageService>(SecureStorageService.new);
   getIt.registerLazySingleton<HiveService>(HiveService.new);
   getIt.registerLazySingleton<PrefsService>(PrefsService.new);
 
@@ -110,9 +113,7 @@ void _registerFirebaseServices() {
 /// Register background task services.
 /// To remove: Delete this method call and related imports.
 void _registerBackgroundServices() {
-  getIt.registerLazySingleton<BackgroundTaskService>(
-    BackgroundTaskService.new,
-  );
+  getIt.registerLazySingleton<BackgroundTaskService>(BackgroundTaskService.new);
   getIt.registerLazySingleton<ForegroundNotificationService>(
     ForegroundNotificationService.new,
   );

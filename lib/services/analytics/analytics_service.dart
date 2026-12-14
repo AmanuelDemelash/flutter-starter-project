@@ -36,11 +36,9 @@ import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Service for tracking analytics events.
 class AnalyticsService {
-  AnalyticsService({
-    FirebaseAnalytics? analytics,
-    AppLogger? logger,
-  })  : _analytics = analytics ?? FirebaseAnalytics.instance,
-        _logger = logger ?? AppLogger();
+  AnalyticsService({FirebaseAnalytics? analytics, AppLogger? logger})
+    : _analytics = analytics ?? FirebaseAnalytics.instance,
+      _logger = logger ?? AppLogger();
 
   final FirebaseAnalytics _analytics;
   final AppLogger _logger;
@@ -56,10 +54,7 @@ class AnalyticsService {
   /// Log a custom event
   Future<void> logEvent(String name, [Map<String, Object>? parameters]) async {
     try {
-      await _analytics.logEvent(
-        name: name,
-        parameters: parameters,
-      );
+      await _analytics.logEvent(name: name, parameters: parameters);
       _logger.debug('Analytics: $name ${parameters ?? ''}');
     } catch (e) {
       _logger.error('Failed to log analytics event', e);

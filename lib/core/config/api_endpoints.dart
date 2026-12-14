@@ -54,11 +54,7 @@ class ApiEndpoints {
   // ─────────────────────────────────────────────────────────────────────────
 
   /// Endpoints that don't require authentication token
-  static const List<String> publicPaths = [
-    login,
-    register,
-    refreshToken,
-  ];
+  static const List<String> publicPaths = [login, register, refreshToken];
 
   /// Check if a path should skip authentication
   static bool shouldSkipAuth(String path) {

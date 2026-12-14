@@ -85,10 +85,7 @@ class WebSocketService {
         headers['Authorization'] = 'Bearer $token';
       }
 
-      _channel = IOWebSocketChannel.connect(
-        wsUrl,
-        headers: headers,
-      );
+      _channel = IOWebSocketChannel.connect(wsUrl, headers: headers);
 
       _subscription = _channel!.stream.listen(
         _onMessage,

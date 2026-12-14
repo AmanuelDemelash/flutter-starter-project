@@ -54,9 +54,7 @@ class BackgroundTaskService {
   /// Initialize WorkManager.
   /// Call this once at app startup.
   Future<void> initialize() async {
-    await _workmanager.initialize(
-      callbackDispatcher,
-    );
+    await _workmanager.initialize(callbackDispatcher);
     _logger.info('BackgroundTaskService initialized');
   }
 
@@ -94,10 +92,8 @@ class BackgroundTaskService {
       taskName,
       inputData: inputData,
       initialDelay: initialDelay ?? Duration.zero,
-      constraints: constraints ??
-          Constraints(
-            networkType: NetworkType.connected,
-          ),
+      constraints:
+          constraints ?? Constraints(networkType: NetworkType.connected),
     );
     _logger.info('One-off task registered: $taskName');
   }

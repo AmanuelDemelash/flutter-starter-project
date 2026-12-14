@@ -40,8 +40,8 @@ class ForceUpdateService {
   ForceUpdateService({
     required DeviceInfoService deviceInfoService,
     AppLogger? logger,
-  })  : _deviceInfo = deviceInfoService,
-        _logger = logger ?? AppLogger();
+  }) : _deviceInfo = deviceInfoService,
+       _logger = logger ?? AppLogger();
 
   final DeviceInfoService _deviceInfo;
   final AppLogger _logger;
@@ -59,16 +59,11 @@ class ForceUpdateService {
   }) async {
     final current = currentVersion ?? _deviceInfo.appVersion;
 
-    _logger.info(
-      'Version check: current=$current, minimum=$minimumVersion',
-    );
+    _logger.info('Version check: current=$current, minimum=$minimumVersion');
 
     if (_isVersionLessThan(current, minimumVersion)) {
       _logger.warn('App update required: $current < $minimumVersion');
-      await _showUpdateDialog(
-        storeUrl: storeUrl,
-        force: forceUpdate,
-      );
+      await _showUpdateDialog(storeUrl: storeUrl, force: forceUpdate);
     }
   }
 

@@ -72,9 +72,9 @@ class _SplashPageState extends State<SplashPage> {
             // App name
             Text(
               FlavorConfig.appTitle,
-              style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                    fontWeight: FontWeight.bold,
-                  ),
+              style: Theme.of(
+                context,
+              ).textTheme.headlineMedium?.copyWith(fontWeight: FontWeight.bold),
             ),
             const SizedBox(height: 48),
 

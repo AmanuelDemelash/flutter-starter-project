@@ -41,11 +41,9 @@ import 'package:flutter_starter_app/core/logging/app_logger.dart';
 
 /// Service for crash reporting and error tracking.
 class CrashService {
-  CrashService({
-    FirebaseCrashlytics? crashlytics,
-    AppLogger? logger,
-  })  : _crashlytics = crashlytics ?? FirebaseCrashlytics.instance,
-        _logger = logger ?? AppLogger();
+  CrashService({FirebaseCrashlytics? crashlytics, AppLogger? logger})
+    : _crashlytics = crashlytics ?? FirebaseCrashlytics.instance,
+      _logger = logger ?? AppLogger();
 
   final FirebaseCrashlytics _crashlytics;
   final AppLogger _logger;

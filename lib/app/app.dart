@@ -28,46 +28,56 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // Note: Wrap with MultiBlocProvider when you have global BLoCs:
-    // return MultiBlocProvider(
-    //   providers: [
-    //     BlocProvider(create: (_) => getIt<AuthBloc>()),
-    //     BlocProvider(create: (_) => getIt<ThemeBloc>()),
-    //   ],
-    //   child: _buildMaterialApp(),
-    // );
-    return _buildMaterialApp();
+    Note: Wrap with MultiBlocProvider when you have global BLoCs:
+    return MultiBlocProvider(
+      providers: [
+        BlocProvider(create: (_) => getIt<ConnectivityBloc>()),
+        BlocProvider(create: (_) => getIt<LanguageBloc>()),
+        BlocProvider(create: (_) => getIt<ThemeBloc>()),
+      ],
+      child: _buildMaterialApp(),
+    );
+   
   }
 
   Widget _buildMaterialApp() {
-    return MaterialApp.router(
-      // App info
-      title: FlavorConfig.appTitle,
-      debugShowCheckedModeBanner: false,
+     return BlocBuilder<LanguageBloc, LanguageState>(
+      builder: (context, languageState) => BlocBuilder<ThemeBloc, ThemeState>(
+        builder: (context, themeState) => ScreenUtilInit(
+          minTextAdapt: true,
+          splitScreenMode: true,
+          builder: (context, child) => MaterialApp.router(
+            // App info
+            title: FlavorConfig.appTitle,
+            debugShowCheckedModeBanner: false,
 
-      // Global snackbar key (for showing snackbars without context)
-      scaffoldMessengerKey: SnackbarService.messengerKey,
+            // Global snackbar key (for showing snackbars without context)
+            scaffoldMessengerKey: SnackbarService.messengerKey,
 
-      // Router
-      routerConfig: AppRouter.router,
+            // Router
+            routerConfig: AppRouter.router,
 
-      // Theme
-      theme: AppTheme.lightTheme,
-      darkTheme: AppTheme.darkTheme,
+            // Theme
+            theme: themeState.useHighContrast
+                ? AppTheme.lightHighContrast
+                : AppTheme.lightTheme,
+            darkTheme: themeState.useHighContrast
+                ? AppTheme.darkHighContrast
+                : AppTheme.darkTheme,
+            themeMode: themeState.themeMode,
 
-      // Localization
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      supportedLocales: AppLocalizations.supportedLocales,
+            // Localization
+            locale: languageState.locale,
+            localizationsDelegates: AppLocalizations.localizationsDelegates,
+            supportedLocales: AppLocalizations.supportedLocales,
 
-      // Builder - wraps all pages with global widgets
-      builder: (context, child) {
-        return _AppBuilder(child: child);
-      },
+            // Builder - wraps all pages with global widgets
+            builder: (context, child) {
+              return _AppBuilder(child: child);
+            },
+          ),
+        ),
+      ),
     );
   }
 }

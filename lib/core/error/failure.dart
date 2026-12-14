@@ -42,11 +42,7 @@ abstract class Failure extends Equatable {
 
 /// Server/API related failures
 class ServerFailure extends Failure {
-  const ServerFailure({
-    required super.message,
-    super.code,
-    this.statusCode,
-  });
+  const ServerFailure({required super.message, super.code, this.statusCode});
 
   final int? statusCode;
 

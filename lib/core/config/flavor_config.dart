@@ -14,11 +14,7 @@
 library;
 
 /// App flavor enum
-enum Flavor {
-  dev,
-  staging,
-  prod,
-}
+enum Flavor { dev, staging, prod }
 
 /// Flavor configuration manager
 class FlavorConfig {
@@ -67,16 +63,11 @@ class FlavorConfig {
 
 /// Flavor-specific values
 class FlavorValues {
-  const FlavorValues({
-    required this.baseUrl,
-    required this.webSocketUrl,
-  });
+  const FlavorValues({required this.baseUrl, required this.webSocketUrl});
 
   /// Factory for unknown/default flavor
-  factory FlavorValues.unknown() => const FlavorValues(
-        baseUrl: '',
-        webSocketUrl: '',
-      );
+  factory FlavorValues.unknown() =>
+      const FlavorValues(baseUrl: '', webSocketUrl: '');
 
   /// API base URL
   final String baseUrl;

@@ -65,10 +65,7 @@ class _HomePageState extends State<HomePage> {
       ),
       body: IndexedStack(
         index: _currentIndex,
-        children: const [
-          _DashboardTab(),
-          _ProfileTab(),
-        ],
+        children: const [_DashboardTab(), _ProfileTab()],
       ),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _currentIndex,
@@ -133,13 +130,11 @@ class _DashboardTab extends StatelessWidget {
                           ),
                           Text(
                             'Your starter project is ready',
-                            style: Theme.of(context)
-                                .textTheme
-                                .bodyMedium
+                            style: Theme.of(context).textTheme.bodyMedium
                                 ?.copyWith(
-                                  color: Theme.of(context)
-                                      .colorScheme
-                                      .onSurfaceVariant,
+                                  color: Theme.of(
+                                    context,
+                                  ).colorScheme.onSurfaceVariant,
                                 ),
                           ),
                         ],
@@ -154,10 +149,7 @@ class _DashboardTab extends StatelessWidget {
         const SizedBox(height: 16),
 
         // Quick actions
-        Text(
-          'Quick Actions',
-          style: Theme.of(context).textTheme.titleMedium,
-        ),
+        Text('Quick Actions', style: Theme.of(context).textTheme.titleMedium),
         const SizedBox(height: 8),
         GridView.count(
           shrinkWrap: true,
@@ -167,11 +159,7 @@ class _DashboardTab extends StatelessWidget {
           crossAxisSpacing: 12,
           childAspectRatio: 1.5,
           children: [
-            _QuickActionCard(
-              icon: Icons.people,
-              label: 'Users',
-              onTap: () {},
-            ),
+            _QuickActionCard(icon: Icons.people, label: 'Users', onTap: () {}),
             _QuickActionCard(
               icon: Icons.analytics,
               label: 'Analytics',
@@ -182,11 +170,7 @@ class _DashboardTab extends StatelessWidget {
               label: 'Settings',
               onTap: () {},
             ),
-            _QuickActionCard(
-              icon: Icons.help,
-              label: 'Help',
-              onTap: () {},
-            ),
+            _QuickActionCard(icon: Icons.help, label: 'Help', onTap: () {}),
           ],
         ),
       ],
@@ -223,10 +207,7 @@ class _QuickActionCard extends StatelessWidget {
                 color: Theme.of(context).colorScheme.primary,
               ),
               const SizedBox(height: 8),
-              Text(
-                label,
-                style: Theme.of(context).textTheme.labelLarge,
-              ),
+              Text(label, style: Theme.of(context).textTheme.labelLarge),
             ],
           ),
         ),
@@ -254,8 +235,9 @@ class _ProfileTab extends StatelessWidget {
               children: [
                 CircleAvatar(
                   radius: 40,
-                  backgroundColor:
-                      Theme.of(context).colorScheme.primaryContainer,
+                  backgroundColor: Theme.of(
+                    context,
+                  ).colorScheme.primaryContainer,
                   child: Icon(
                     Icons.person,
                     size: 40,
@@ -270,8 +252,8 @@ class _ProfileTab extends StatelessWidget {
                 Text(
                   'user@example.com',
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                        color: Theme.of(context).colorScheme.onSurfaceVariant,
-                      ),
+                    color: Theme.of(context).colorScheme.onSurfaceVariant,
+                  ),
                 ),
               ],
             ),
@@ -280,10 +262,7 @@ class _ProfileTab extends StatelessWidget {
         const SizedBox(height: 16),
 
         // App info
-        Text(
-          'App Information',
-          style: Theme.of(context).textTheme.titleMedium,
-        ),
+        Text('App Information', style: Theme.of(context).textTheme.titleMedium),
         const SizedBox(height: 8),
         Card(
           child: Column(
@@ -339,8 +318,8 @@ class _InfoTile extends StatelessWidget {
       trailing: Text(
         value,
         style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-              color: Theme.of(context).colorScheme.onSurfaceVariant,
-            ),
+          color: Theme.of(context).colorScheme.onSurfaceVariant,
+        ),
       ),
     );
   }

@@ -40,7 +40,7 @@ import 'package:flutter_starter_app/core/logging/app_logger.dart';
 /// Service for managing foreground services.
 class ForegroundNotificationService {
   ForegroundNotificationService({AppLogger? logger})
-      : _logger = logger ?? AppLogger();
+    : _logger = logger ?? AppLogger();
 
   final AppLogger _logger;
   final FlutterBackgroundService _service = FlutterBackgroundService();
@@ -141,9 +141,7 @@ Future<void> onStart(ServiceInstance service) async {
     }
 
     // Send data back to main app
-    service.invoke('update', {
-      'timestamp': DateTime.now().toIso8601String(),
-    });
+    service.invoke('update', {'timestamp': DateTime.now().toIso8601String()});
   });
 }
 

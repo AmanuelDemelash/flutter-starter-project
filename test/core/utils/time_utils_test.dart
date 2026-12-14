@@ -41,8 +41,9 @@ void main() {
       });
 
       test('returns minutes ago', () {
-        final fiveMinutesAgo =
-            DateTime.now().subtract(const Duration(minutes: 5));
+        final fiveMinutesAgo = DateTime.now().subtract(
+          const Duration(minutes: 5),
+        );
         expect(TimeUtils.timeAgo(fiveMinutesAgo), '5 minutes ago');
       });
 

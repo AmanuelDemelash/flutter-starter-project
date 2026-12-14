@@ -34,9 +34,8 @@ import 'package:package_info_plus/package_info_plus.dart';
 
 /// Service for accessing device and app information.
 class DeviceInfoService {
-  DeviceInfoService({
-    DeviceInfoPlugin? deviceInfoPlugin,
-  }) : _deviceInfoPlugin = deviceInfoPlugin ?? DeviceInfoPlugin();
+  DeviceInfoService({DeviceInfoPlugin? deviceInfoPlugin})
+    : _deviceInfoPlugin = deviceInfoPlugin ?? DeviceInfoPlugin();
 
   final DeviceInfoPlugin _deviceInfoPlugin;
 
@@ -104,10 +103,7 @@ class DeviceInfoService {
   Future<void> init() async {
     if (_isInitialized) return;
 
-    await Future.wait([
-      _loadDeviceInfo(),
-      _loadPackageInfo(),
-    ]);
+    await Future.wait([_loadDeviceInfo(), _loadPackageInfo()]);
 
     _isInitialized = true;
   }
@@ -152,16 +148,16 @@ class DeviceInfoService {
 
   /// Convert all info to a map (useful for analytics)
   Map<String, String> toMap() => {
-        'device_id': _deviceId,
-        'device_model': _deviceModel,
-        'os_version': _osVersion,
-        'platform': _platform,
-        'manufacturer': _manufacturer,
-        'app_version': _appVersion,
-        'build_number': _buildNumber,
-        'package_name': _packageName,
-        'app_name': _appName,
-      };
+    'device_id': _deviceId,
+    'device_model': _deviceModel,
+    'os_version': _osVersion,
+    'platform': _platform,
+    'manufacturer': _manufacturer,
+    'app_version': _appVersion,
+    'build_number': _buildNumber,
+    'package_name': _packageName,
+    'app_name': _appName,
+  };
 
   @override
   String toString() =>

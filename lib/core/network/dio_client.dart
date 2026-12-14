@@ -61,17 +61,12 @@ class DioClient {
 
   /// Default Dio options
   BaseOptions get _baseOptions => BaseOptions(
-        baseUrl: _baseUrl,
-        connectTimeout:
-            const Duration(milliseconds: AppConstants.connectTimeout),
-        receiveTimeout:
-            const Duration(milliseconds: AppConstants.receiveTimeout),
-        sendTimeout: const Duration(milliseconds: AppConstants.defaultTimeout),
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json',
-        },
-      );
+    baseUrl: _baseUrl,
+    connectTimeout: const Duration(milliseconds: AppConstants.connectTimeout),
+    receiveTimeout: const Duration(milliseconds: AppConstants.receiveTimeout),
+    sendTimeout: const Duration(milliseconds: AppConstants.defaultTimeout),
+    headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
+  );
 
   /// Setup interceptors
   void _setupInterceptors() {
@@ -96,13 +91,12 @@ class DioClient {
     Map<String, dynamic>? queryParameters,
     Options? options,
     CancelToken? cancelToken,
-  }) =>
-      _dio.get<T>(
-        path,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-      );
+  }) => _dio.get<T>(
+    path,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+  );
 
   /// POST request
   Future<Response<T>> post<T>(
@@ -111,14 +105,13 @@ class DioClient {
     Map<String, dynamic>? queryParameters,
     Options? options,
     CancelToken? cancelToken,
-  }) =>
-      _dio.post<T>(
-        path,
-        data: data,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-      );
+  }) => _dio.post<T>(
+    path,
+    data: data,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+  );
 
   /// PUT request
   Future<Response<T>> put<T>(
@@ -127,14 +120,13 @@ class DioClient {
     Map<String, dynamic>? queryParameters,
     Options? options,
     CancelToken? cancelToken,
-  }) =>
-      _dio.put<T>(
-        path,
-        data: data,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-      );
+  }) => _dio.put<T>(
+    path,
+    data: data,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+  );
 
   /// PATCH request
   Future<Response<T>> patch<T>(
@@ -143,14 +135,13 @@ class DioClient {
     Map<String, dynamic>? queryParameters,
     Options? options,
     CancelToken? cancelToken,
-  }) =>
-      _dio.patch<T>(
-        path,
-        data: data,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-      );
+  }) => _dio.patch<T>(
+    path,
+    data: data,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+  );
 
   /// DELETE request
   Future<Response<T>> delete<T>(
@@ -159,14 +150,13 @@ class DioClient {
     Map<String, dynamic>? queryParameters,
     Options? options,
     CancelToken? cancelToken,
-  }) =>
-      _dio.delete<T>(
-        path,
-        data: data,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-      );
+  }) => _dio.delete<T>(
+    path,
+    data: data,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+  );
 
   /// Upload file with multipart form data
   Future<Response<T>> upload<T>(
@@ -176,15 +166,14 @@ class DioClient {
     Options? options,
     CancelToken? cancelToken,
     void Function(int, int)? onSendProgress,
-  }) =>
-      _dio.post<T>(
-        path,
-        data: data,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-        onSendProgress: onSendProgress,
-      );
+  }) => _dio.post<T>(
+    path,
+    data: data,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+    onSendProgress: onSendProgress,
+  );
 
   /// Download file
   Future<Response> download(
@@ -194,13 +183,12 @@ class DioClient {
     Options? options,
     CancelToken? cancelToken,
     void Function(int, int)? onReceiveProgress,
-  }) =>
-      _dio.download(
-        urlPath,
-        savePath,
-        queryParameters: queryParameters,
-        options: options,
-        cancelToken: cancelToken,
-        onReceiveProgress: onReceiveProgress,
-      );
+  }) => _dio.download(
+    urlPath,
+    savePath,
+    queryParameters: queryParameters,
+    options: options,
+    cancelToken: cancelToken,
+    onReceiveProgress: onReceiveProgress,
+  );
 }

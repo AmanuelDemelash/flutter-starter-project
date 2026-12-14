@@ -60,10 +60,7 @@ enum PaginatedStatus { initial, loading, loaded, error }
 class PaginatedState<T> extends Equatable {
   /// Initial empty state.
   factory PaginatedState.initial() {
-    return const PaginatedState(
-      items: [],
-      status: PaginatedStatus.initial,
-    );
+    return const PaginatedState(items: [], status: PaginatedStatus.initial);
   }
   const PaginatedState({
     required this.items,
@@ -119,17 +116,18 @@ class PaginatedState<T> extends Equatable {
   }
 
   @override
-  List<Object?> get props =>
-      [items, status, currentPage, hasMore, errorMessage];
+  List<Object?> get props => [
+    items,
+    status,
+    currentPage,
+    hasMore,
+    errorMessage,
+  ];
 }
 
 /// A page of data returned from the API.
 class PagedData<T> {
-  const PagedData({
-    required this.items,
-    required this.hasMore,
-    this.total,
-  });
+  const PagedData({required this.items, required this.hasMore, this.total});
 
   final List<T> items;
   final bool hasMore;

@@ -103,9 +103,7 @@ class HiveService {
 
   void _ensureInitialized() {
     if (_box == null || !_box!.isOpen) {
-      throw StateError(
-        'HiveService not initialized. Call init() first.',
-      );
+      throw StateError('HiveService not initialized. Call init() first.');
     }
   }
 }

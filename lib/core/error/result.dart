@@ -27,23 +27,14 @@ library;
 
 /// Result type for operations that can succeed or fail.
 class Result<T> {
-  const Result._({
-    this.data,
-    this.error,
-    required this.isSuccess,
-  });
+  const Result._({this.data, this.error, required this.isSuccess});
 
   /// Creates a success result with data.
-  factory Result.success(T data) => Result._(
-        data: data,
-        isSuccess: true,
-      );
+  factory Result.success(T data) => Result._(data: data, isSuccess: true);
 
   /// Creates a failure result with error message.
-  factory Result.failure(String error) => Result._(
-        error: error,
-        isSuccess: false,
-      );
+  factory Result.failure(String error) =>
+      Result._(error: error, isSuccess: false);
 
   /// The success data (null if failure).
   final T? data;

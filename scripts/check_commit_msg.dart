@@ -57,7 +57,8 @@ void main(List<String> args) {
     print('  docs     - Documentation only changes');
     print('  style    - Formatting, missing semicolons, etc.');
     print(
-        '  refactor - Code change that neither fixes a bug nor adds a feature');
+      '  refactor - Code change that neither fixes a bug nor adds a feature',
+    );
     print('  perf     - Performance improvement');
     print('  test     - Adding missing tests');
     print('  build    - Changes to build system or dependencies');
