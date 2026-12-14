@@ -28,8 +28,8 @@ class ConnectivityBloc extends Bloc<ConnectivityEvent, ConnectivityState> {
     CheckConnectivity event,
     Emitter<ConnectivityState> emit,
   ) async {
-    final List<ConnectivityResult> result =
-        await _connectivity.checkConnectivity();
+    final List<ConnectivityResult> result = await _connectivity
+        .checkConnectivity();
     if (result.contains(ConnectivityResult.none)) {
       emit(Disconnected());
     } else {

@@ -97,9 +97,7 @@ class _AppBuilder extends StatelessWidget {
         // Unfocus any text field when tapping outside
         FocusManager.instance.primaryFocus?.unfocus();
       },
-      child: ConnectivityBanner(
-        child: child ?? const SizedBox.shrink(),
-      ),
+      child: ConnectivityBanner(child: child ?? const SizedBox.shrink()),
     );
   }
 }

@@ -223,97 +223,97 @@ class AppTheme {
 
   /// Text theme using AppThemeConstants for consistent font sizes
   static TextTheme get _textTheme => TextTheme(
-        displayLarge: TextStyle(
-          fontSize: AppThemeConstants.fontSizeDisplayLarge,
-          fontWeight: FontWeight.w400,
-          letterSpacing: -0.25,
-          height: 1.1228070175438596,
-        ),
-        displayMedium: TextStyle(
-          fontSize: AppThemeConstants.fontSizeDisplayMedium,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.1555555555555554,
-        ),
-        displaySmall: TextStyle(
-          fontSize: AppThemeConstants.fontSizeDisplaySmall,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.2222222222222223,
-        ),
-        headlineLarge: TextStyle(
-          fontSize: AppThemeConstants.fontSizeHeadlineLarge,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.25,
-        ),
-        headlineMedium: TextStyle(
-          fontSize: AppThemeConstants.fontSizeHeadlineMedium,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.2857142857142858,
-        ),
-        headlineSmall: TextStyle(
-          fontSize: AppThemeConstants.fontSizeHeadlineSmall,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.3333333333333333,
-        ),
-        titleLarge: TextStyle(
-          fontSize: AppThemeConstants.fontSizeTitleLarge,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0,
-          height: 1.2727272727272727,
-        ),
-        titleMedium: TextStyle(
-          fontSize: AppThemeConstants.fontSizeTitleMedium,
-          fontWeight: FontWeight.w500,
-          letterSpacing: 0.15,
-          height: 1.5,
-        ),
-        titleSmall: TextStyle(
-          fontSize: AppThemeConstants.fontSizeTitleSmall,
-          fontWeight: FontWeight.w500,
-          letterSpacing: 0.1,
-          height: 1.4285714285714286,
-        ),
-        labelLarge: TextStyle(
-          fontSize: AppThemeConstants.fontSizeLabelLarge,
-          fontWeight: FontWeight.w500,
-          letterSpacing: 0.1,
-          height: 1.4285714285714286,
-        ),
-        labelMedium: TextStyle(
-          fontSize: AppThemeConstants.fontSizeLabelMedium,
-          fontWeight: FontWeight.w500,
-          letterSpacing: 0.5,
-          height: 1.3333333333333333,
-        ),
-        labelSmall: TextStyle(
-          fontSize: AppThemeConstants.fontSizeLabelSmall,
-          fontWeight: FontWeight.w500,
-          letterSpacing: 0.5,
-          height: 1.4545454545454546,
-        ),
-        bodyLarge: TextStyle(
-          fontSize: AppThemeConstants.fontSizeBodyLarge,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0.15,
-          height: 1.5,
-        ),
-        bodyMedium: TextStyle(
-          fontSize: AppThemeConstants.fontSizeBodyMedium,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0.25,
-          height: 1.4285714285714286,
-        ),
-        bodySmall: TextStyle(
-          fontSize: AppThemeConstants.fontSizeBodySmall,
-          fontWeight: FontWeight.w400,
-          letterSpacing: 0.4,
-          height: 1.3333333333333333,
-        ),
-      );
+    displayLarge: TextStyle(
+      fontSize: AppThemeConstants.fontSizeDisplayLarge,
+      fontWeight: FontWeight.w400,
+      letterSpacing: -0.25,
+      height: 1.1228070175438596,
+    ),
+    displayMedium: TextStyle(
+      fontSize: AppThemeConstants.fontSizeDisplayMedium,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.1555555555555554,
+    ),
+    displaySmall: TextStyle(
+      fontSize: AppThemeConstants.fontSizeDisplaySmall,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.2222222222222223,
+    ),
+    headlineLarge: TextStyle(
+      fontSize: AppThemeConstants.fontSizeHeadlineLarge,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.25,
+    ),
+    headlineMedium: TextStyle(
+      fontSize: AppThemeConstants.fontSizeHeadlineMedium,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.2857142857142858,
+    ),
+    headlineSmall: TextStyle(
+      fontSize: AppThemeConstants.fontSizeHeadlineSmall,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.3333333333333333,
+    ),
+    titleLarge: TextStyle(
+      fontSize: AppThemeConstants.fontSizeTitleLarge,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0,
+      height: 1.2727272727272727,
+    ),
+    titleMedium: TextStyle(
+      fontSize: AppThemeConstants.fontSizeTitleMedium,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.15,
+      height: 1.5,
+    ),
+    titleSmall: TextStyle(
+      fontSize: AppThemeConstants.fontSizeTitleSmall,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.1,
+      height: 1.4285714285714286,
+    ),
+    labelLarge: TextStyle(
+      fontSize: AppThemeConstants.fontSizeLabelLarge,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.1,
+      height: 1.4285714285714286,
+    ),
+    labelMedium: TextStyle(
+      fontSize: AppThemeConstants.fontSizeLabelMedium,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.5,
+      height: 1.3333333333333333,
+    ),
+    labelSmall: TextStyle(
+      fontSize: AppThemeConstants.fontSizeLabelSmall,
+      fontWeight: FontWeight.w500,
+      letterSpacing: 0.5,
+      height: 1.4545454545454546,
+    ),
+    bodyLarge: TextStyle(
+      fontSize: AppThemeConstants.fontSizeBodyLarge,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0.15,
+      height: 1.5,
+    ),
+    bodyMedium: TextStyle(
+      fontSize: AppThemeConstants.fontSizeBodyMedium,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0.25,
+      height: 1.4285714285714286,
+    ),
+    bodySmall: TextStyle(
+      fontSize: AppThemeConstants.fontSizeBodySmall,
+      fontWeight: FontWeight.w400,
+      letterSpacing: 0.4,
+      height: 1.3333333333333333,
+    ),
+  );
 
   /// Elevated button theme
   static ElevatedButtonThemeData get _elevatedButtonTheme =>
@@ -332,16 +332,16 @@ class AppTheme {
 
   /// Text button theme
   static TextButtonThemeData get _textButtonTheme => TextButtonThemeData(
-        style: TextButton.styleFrom(
-          padding: EdgeInsets.symmetric(
-            horizontal: AppThemeConstants.spacingLG,
-            vertical: AppThemeConstants.spacingMD,
-          ),
-          shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(AppThemeConstants.radiusMD),
-          ),
-        ),
-      );
+    style: TextButton.styleFrom(
+      padding: EdgeInsets.symmetric(
+        horizontal: AppThemeConstants.spacingLG,
+        vertical: AppThemeConstants.spacingMD,
+      ),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(AppThemeConstants.radiusMD),
+      ),
+    ),
+  );
 
   /// Outlined button theme
   static OutlinedButtonThemeData get _outlinedButtonTheme =>
@@ -395,40 +395,40 @@ class AppTheme {
 
   /// App bar theme for light mode
   static AppBarTheme get _lightAppBarTheme => AppBarTheme(
-        elevation: AppThemeConstants.elevationLevel0,
-        centerTitle: false,
-        backgroundColor: const Color(0xFFFFFFFF),
-        titleSpacing: AppThemeConstants.spacingMD,
-        scrolledUnderElevation: AppThemeConstants.elevationLevel0,
-      );
+    elevation: AppThemeConstants.elevationLevel0,
+    centerTitle: false,
+    backgroundColor: const Color(0xFFFFFFFF),
+    titleSpacing: AppThemeConstants.spacingMD,
+    scrolledUnderElevation: AppThemeConstants.elevationLevel0,
+  );
 
   /// App bar theme for dark mode
   static AppBarTheme get _darkAppBarTheme => AppBarTheme(
-        elevation: AppThemeConstants.elevationLevel0,
-        centerTitle: false,
-        titleSpacing: AppThemeConstants.spacingMD,
-        scrolledUnderElevation: AppThemeConstants.elevationLevel0,
-      );
+    elevation: AppThemeConstants.elevationLevel0,
+    centerTitle: false,
+    titleSpacing: AppThemeConstants.spacingMD,
+    scrolledUnderElevation: AppThemeConstants.elevationLevel0,
+  );
 
   /// Card theme
   static CardThemeData get _cardTheme => CardThemeData(
-        elevation: AppThemeConstants.elevationLevel1,
-        margin: EdgeInsets.all(AppThemeConstants.spacingSM),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppThemeConstants.radiusLG),
-        ),
-      );
+    elevation: AppThemeConstants.elevationLevel1,
+    margin: EdgeInsets.all(AppThemeConstants.spacingSM),
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppThemeConstants.radiusLG),
+    ),
+  );
 
   /// Chip theme
   static ChipThemeData get _chipTheme => ChipThemeData(
-        padding: EdgeInsets.symmetric(
-          horizontal: AppThemeConstants.spacingMD,
-          vertical: AppThemeConstants.spacingSM,
-        ),
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppThemeConstants.radiusFull),
-        ),
-      );
+    padding: EdgeInsets.symmetric(
+      horizontal: AppThemeConstants.spacingMD,
+      vertical: AppThemeConstants.spacingSM,
+    ),
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppThemeConstants.radiusFull),
+    ),
+  );
 
   /// Progress indicator theme
   static const ProgressIndicatorThemeData _progressIndicatorTheme =
@@ -436,9 +436,9 @@ class AppTheme {
 
   /// Divider theme
   static DividerThemeData get _dividerTheme => DividerThemeData(
-        thickness: AppThemeConstants.borderWidthThin,
-        space: AppThemeConstants.spacingMD,
-      );
+    thickness: AppThemeConstants.borderWidthThin,
+    space: AppThemeConstants.spacingMD,
+  );
 
   /// Bottom navigation bar theme
   static BottomNavigationBarThemeData _bottomNavigationBarTheme(
@@ -458,11 +458,11 @@ class AppTheme {
 
   /// Tab bar theme
   static TabBarThemeData get _tabBarTheme => TabBarThemeData(
-        labelPadding: EdgeInsets.symmetric(
-          horizontal: AppThemeConstants.spacingMD,
-          vertical: AppThemeConstants.spacingSM,
-        ),
-      );
+    labelPadding: EdgeInsets.symmetric(
+      horizontal: AppThemeConstants.spacingMD,
+      vertical: AppThemeConstants.spacingSM,
+    ),
+  );
 
   /// Switch theme
   static SwitchThemeData _switchTheme(ColorScheme colorScheme) =>
@@ -477,10 +477,10 @@ class AppTheme {
 
   /// Checkbox theme
   static CheckboxThemeData get _checkboxTheme => CheckboxThemeData(
-        shape: RoundedRectangleBorder(
-          borderRadius: BorderRadius.circular(AppThemeConstants.radiusXS),
-        ),
-      );
+    shape: RoundedRectangleBorder(
+      borderRadius: BorderRadius.circular(AppThemeConstants.radiusXS),
+    ),
+  );
 
   /// Radio theme
   static const RadioThemeData _radioTheme = RadioThemeData();

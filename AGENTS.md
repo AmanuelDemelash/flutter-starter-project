@@ -4,7 +4,7 @@ Guidance for AI coding agents working in this repository.
 
 ## Project Overview
 
-`flutter_starter_app` is a production-ready, modular Flutter starter application (Dart SDK `>=3.3.0 <4.0.0`).
+`flutter_starter_app` is a production-ready, modular Flutter starter application (Dart SDK `>=3.10.0 <4.0.0`).
 Every module is designed to be **independently removable** without breaking the rest of the codebase. Core bootstrap only initializes services that are registered in dependency injection.
 
 ## Architecture & Directory Structure
