@@ -37,8 +37,8 @@ import 'package:flutter_starter_app/core/logging/app_logger.dart';
 /// Service for tracking analytics events.
 class AnalyticsService {
   AnalyticsService({FirebaseAnalytics? analytics, AppLogger? logger})
-    : _analytics = analytics ?? FirebaseAnalytics.instance,
-      _logger = logger ?? AppLogger();
+      : _analytics = analytics ?? FirebaseAnalytics.instance,
+        _logger = logger ?? AppLogger();
 
   final FirebaseAnalytics _analytics;
   final AppLogger _logger;

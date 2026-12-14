@@ -27,6 +27,9 @@
 /// 4. Remove initialization from main.dart (if any)
 library;
 
+import 'package:flutter_starter_app/core/common/bloc/internet_connection_bloc/connectivity_bloc.dart';
+import 'package:flutter_starter_app/core/common/bloc/language_bloc/language_bloc.dart';
+import 'package:flutter_starter_app/core/common/bloc/theme_bloc/theme_bloc.dart';
 import 'package:flutter_starter_app/core/logging/app_logger.dart';
 import 'package:flutter_starter_app/core/network/dio_client.dart';
 import 'package:flutter_starter_app/core/network/network_info.dart';

@@ -24,8 +24,6 @@ library;
 import 'package:flutter/material.dart';
 import 'package:flutter_starter_app/core/di/injection.dart';
 import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
-import 'package:flutter_starter_app/features/auth/presentation/pages/login_page.dart';
-import 'package:flutter_starter_app/features/auth/presentation/pages/splash_page.dart';
 import 'package:flutter_starter_app/features/home/presentation/pages/home_page.dart';
 import 'package:go_router/go_router.dart';
 
@@ -64,18 +62,6 @@ class AppRouter {
   /// App routes
   static final List<RouteBase> _routes = [
     // Splash / Loading
-    GoRoute(
-      path: splash,
-      name: 'splash',
-      builder: (context, state) => const SplashPage(),
-    ),
-
-    // Auth routes
-    GoRoute(
-      path: login,
-      name: 'login',
-      builder: (context, state) => const LoginPage(),
-    ),
 
     // Home routes
     GoRoute(

@@ -130,7 +130,9 @@ class _DashboardTab extends StatelessWidget {
                           ),
                           Text(
                             'Your starter project is ready',
-                            style: Theme.of(context).textTheme.bodyMedium
+                            style: Theme.of(context)
+                                .textTheme
+                                .bodyMedium
                                 ?.copyWith(
                                   color: Theme.of(
                                     context,
@@ -252,8 +254,8 @@ class _ProfileTab extends StatelessWidget {
                 Text(
                   'user@example.com',
                   style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-                    color: Theme.of(context).colorScheme.onSurfaceVariant,
-                  ),
+                        color: Theme.of(context).colorScheme.onSurfaceVariant,
+                      ),
                 ),
               ],
             ),
@@ -318,8 +320,8 @@ class _InfoTile extends StatelessWidget {
       trailing: Text(
         value,
         style: Theme.of(context).textTheme.bodyMedium?.copyWith(
-          color: Theme.of(context).colorScheme.onSurfaceVariant,
-        ),
+              color: Theme.of(context).colorScheme.onSurfaceVariant,
+            ),
       ),
     );
   }

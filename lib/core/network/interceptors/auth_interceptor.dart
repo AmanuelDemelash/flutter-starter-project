@@ -22,7 +22,7 @@ import 'package:flutter_starter_app/core/storage/secure_storage_service.dart';
 /// Interceptor for handling authentication tokens.
 class AuthInterceptor extends Interceptor {
   AuthInterceptor(this._secureStorage, this._dio, {AppLogger? logger})
-    : _logger = logger ?? AppLogger();
+      : _logger = logger ?? AppLogger();
 
   final SecureStorageService _secureStorage;
   final Dio _dio;

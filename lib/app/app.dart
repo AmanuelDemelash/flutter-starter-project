@@ -10,11 +10,15 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
-// import 'package:flutter_bloc/flutter_bloc.dart'; // Uncomment when adding BLoCs
-
+import 'package:flutter_bloc/flutter_bloc.dart';
+import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_starter_app/app/router.dart';
 import 'package:flutter_starter_app/app/theme/app_theme.dart';
+import 'package:flutter_starter_app/core/common/bloc/internet_connection_bloc/connectivity_bloc.dart';
+import 'package:flutter_starter_app/core/common/bloc/language_bloc/language_bloc.dart';
+import 'package:flutter_starter_app/core/common/bloc/language_bloc/language_state.dart';
+import 'package:flutter_starter_app/core/common/bloc/theme_bloc/theme_bloc.dart';
+import 'package:flutter_starter_app/core/common/bloc/theme_bloc/theme_state.dart';
 import 'package:flutter_starter_app/core/config/flavor_config.dart';
 import 'package:flutter_starter_app/core/di/injection.dart';
 import 'package:flutter_starter_app/l10n/app_localizations.dart';
@@ -28,7 +32,6 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    Note: Wrap with MultiBlocProvider when you have global BLoCs:
     return MultiBlocProvider(
       providers: [
         BlocProvider(create: (_) => getIt<ConnectivityBloc>()),
@@ -37,11 +40,10 @@ class App extends StatelessWidget {
       ],
       child: _buildMaterialApp(),
     );
-   
   }
 
   Widget _buildMaterialApp() {
-     return BlocBuilder<LanguageBloc, LanguageState>(
+    return BlocBuilder<LanguageBloc, LanguageState>(
       builder: (context, languageState) => BlocBuilder<ThemeBloc, ThemeState>(
         builder: (context, themeState) => ScreenUtilInit(
           minTextAdapt: true,

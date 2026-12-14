@@ -1,7 +1,6 @@
 import 'dart:ui';
-
-import 'package:addis_ev_flutter/core/common/bloc/language_bloc/language_event.dart';
-import 'package:addis_ev_flutter/core/common/bloc/language_bloc/language_state.dart';
+import 'package:flutter_starter_app/core/common/bloc/language_bloc/language_event.dart';
+import 'package:flutter_starter_app/core/common/bloc/language_bloc/language_state.dart';
 import 'package:hydrated_bloc/hydrated_bloc.dart';
 
 class LanguageBloc extends HydratedBloc<LanguageEvent, LanguageState> {

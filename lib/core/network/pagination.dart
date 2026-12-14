@@ -117,12 +117,12 @@ class PaginatedState<T> extends Equatable {
 
   @override
   List<Object?> get props => [
-    items,
-    status,
-    currentPage,
-    hasMore,
-    errorMessage,
-  ];
+        items,
+        status,
+        currentPage,
+        hasMore,
+        errorMessage,
+      ];
 }
 
 /// A page of data returned from the API.

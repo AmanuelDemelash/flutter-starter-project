@@ -38,7 +38,7 @@ abstract class NetworkInfo {
 /// Implementation using connectivity_plus
 class NetworkInfoImpl implements NetworkInfo {
   NetworkInfoImpl({Connectivity? connectivity})
-    : _connectivity = connectivity ?? Connectivity();
+      : _connectivity = connectivity ?? Connectivity();
 
   final Connectivity _connectivity;
 

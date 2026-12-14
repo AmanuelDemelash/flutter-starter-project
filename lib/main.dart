@@ -15,7 +15,6 @@
 /// 10. Run app
 library;
 
-// TODO: Remove ignore when Firebase is configured
 // ignore_for_file: unused_import
 
 import 'dart:async';

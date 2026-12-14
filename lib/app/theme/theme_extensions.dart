@@ -1,6 +1,6 @@
-import 'package:addis_ev_flutter/app/theme/app_theme_constants.dart';
-import 'package:addis_ev_flutter/l10n/app_localizations.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_starter_app/app/theme/app_theme_constants.dart';
+import 'package:flutter_starter_app/l10n/app_localizations.dart';
 
 /// 🚀 Flutter Theme Extensions
 ///
@@ -43,39 +43,39 @@ extension ThemeExtensions on BuildContext {
 extension SpacingExtensions on BuildContext {
   /// Extra small gap (4px) - For tight layouts, icon-text spacing
   Widget get gapXS => SizedBox(
-    width: AppThemeConstants.spacingXS,
-    height: AppThemeConstants.spacingXS,
-  );
+        width: AppThemeConstants.spacingXS,
+        height: AppThemeConstants.spacingXS,
+      );
 
   /// Small gap (8px) - For compact layouts, button spacing
   Widget get gapSM => SizedBox(
-    width: AppThemeConstants.spacingSM,
-    height: AppThemeConstants.spacingSM,
-  );
+        width: AppThemeConstants.spacingSM,
+        height: AppThemeConstants.spacingSM,
+      );
 
   /// Medium gap (16px) - For standard content spacing, form fields
   Widget get gapMD => SizedBox(
-    width: AppThemeConstants.spacingMD,
-    height: AppThemeConstants.spacingMD,
-  );
+        width: AppThemeConstants.spacingMD,
+        height: AppThemeConstants.spacingMD,
+      );
 
   /// Large gap (24px) - For section spacing, card separation
   Widget get gapLG => SizedBox(
-    width: AppThemeConstants.spacingLG,
-    height: AppThemeConstants.spacingLG,
-  );
+        width: AppThemeConstants.spacingLG,
+        height: AppThemeConstants.spacingLG,
+      );
 
   /// Extra large gap (32px) - For major section breaks
   Widget get gapXL => SizedBox(
-    width: AppThemeConstants.spacingXL,
-    height: AppThemeConstants.spacingXL,
-  );
+        width: AppThemeConstants.spacingXL,
+        height: AppThemeConstants.spacingXL,
+      );
 
   /// Double extra large gap (48px) - For dramatic spacing, screen sections
   Widget get gapXXL => SizedBox(
-    width: AppThemeConstants.spacingXXL,
-    height: AppThemeConstants.spacingXXL,
-  );
+        width: AppThemeConstants.spacingXXL,
+        height: AppThemeConstants.spacingXXL,
+      );
 }
 
 /// Padding extensions - Space inside widgets

@@ -47,11 +47,11 @@ class PushNotificationService {
     FlutterLocalNotificationsPlugin? localNotifications,
     PermissionService? permissionService,
     AppLogger? logger,
-  }) : _messaging = messaging ?? FirebaseMessaging.instance,
-       _localNotifications =
-           localNotifications ?? FlutterLocalNotificationsPlugin(),
-       _permissionService = permissionService ?? PermissionService(),
-       _logger = logger ?? AppLogger();
+  })  : _messaging = messaging ?? FirebaseMessaging.instance,
+        _localNotifications =
+            localNotifications ?? FlutterLocalNotificationsPlugin(),
+        _permissionService = permissionService ?? PermissionService(),
+        _logger = logger ?? AppLogger();
 
   final FirebaseMessaging _messaging;
   final FlutterLocalNotificationsPlugin _localNotifications;
@@ -139,8 +139,7 @@ class PushNotificationService {
 
     await _localNotifications
         .resolvePlatformSpecificImplementation<
-          AndroidFlutterLocalNotificationsPlugin
-        >()
+            AndroidFlutterLocalNotificationsPlugin>()
         ?.createNotificationChannel(channel);
   }
 

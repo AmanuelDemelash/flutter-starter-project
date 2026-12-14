@@ -1,6 +1,6 @@
-import 'package:addis_ev_flutter/core/common/bloc/theme_bloc/theme_event.dart';
-import 'package:addis_ev_flutter/core/common/bloc/theme_bloc/theme_state.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_starter_app/core/common/bloc/theme_bloc/theme_event.dart';
+import 'package:flutter_starter_app/core/common/bloc/theme_bloc/theme_state.dart';
 import 'package:hydrated_bloc/hydrated_bloc.dart';
 
 class ThemeBloc extends HydratedBloc<ThemeEvent, ThemeState> {

@@ -40,8 +40,8 @@ class ForceUpdateService {
   ForceUpdateService({
     required DeviceInfoService deviceInfoService,
     AppLogger? logger,
-  }) : _deviceInfo = deviceInfoService,
-       _logger = logger ?? AppLogger();
+  })  : _deviceInfo = deviceInfoService,
+        _logger = logger ?? AppLogger();
 
   final DeviceInfoService _deviceInfo;
   final AppLogger _logger;

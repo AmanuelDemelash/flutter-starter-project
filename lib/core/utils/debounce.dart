@@ -44,7 +44,7 @@ import 'dart:async';
 /// Debouncer delays execution until no calls have been made for [duration].
 class Debouncer {
   Debouncer({int milliseconds = 300})
-    : _duration = Duration(milliseconds: milliseconds);
+      : _duration = Duration(milliseconds: milliseconds);
 
   final Duration _duration;
   Timer? _timer;
@@ -74,7 +74,7 @@ class Debouncer {
 /// Throttler limits execution to once per [duration].
 class Throttler {
   Throttler({int milliseconds = 300})
-    : _duration = Duration(milliseconds: milliseconds);
+      : _duration = Duration(milliseconds: milliseconds);
 
   final Duration _duration;
   DateTime? _lastExecutionTime;
