@@ -2,6 +2,10 @@
 
 A **production-ready, modular Flutter starter app**. This starter provides a solid foundation with best practices, clean architecture, and commonly needed features that can be selectively enabled or removed.
 
+## Documentation
+
+- [Architecture Decisions & Project Documentation](https://flutter-starter-project-doc.vercel.app/docs/architecture-decisions)
+
 ## Features
 
 - **Clean Architecture** with feature-based structure
