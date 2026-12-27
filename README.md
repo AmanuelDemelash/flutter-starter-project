@@ -93,6 +93,9 @@ Run `make help` to see all commands:
 | `make build-prod-apk` | Build production APK |
 | `make build-prod-appbundle` | Build production AAB |
 | `make build-prod-ios` | Build production iOS |
+| `make build-dev-ipa` | Build dev IPA |
+| `make build-staging-ipa` | Build staging IPA |
+| `make build-prod-ipa` | Build production IPA |
 
 ### Next Steps
 

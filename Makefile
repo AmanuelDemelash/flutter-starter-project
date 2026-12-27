@@ -94,6 +94,15 @@ build-prod-appbundle: ## Build production App Bundle (Play Store)
 build-prod-ios: ## Build production iOS (requires macOS)
 	flutter build ios --release --dart-define=FLAVOR=prod
 
+build-dev-ipa: ## Build dev IPA (requires macOS)
+	flutter build ipa --release --dart-define-from-file=env/dev.json
+
+build-staging-ipa: ## Build staging IPA (requires macOS)
+	flutter build ipa --release --dart-define-from-file=env/staging.json
+
+build-prod-ipa: ## Build production IPA (requires macOS)
+	flutter build ipa --release --dart-define-from-file=env/prod.json
+
 # ─────────────────────────────────────────────────────────────────────────────
 # Run
 # ─────────────────────────────────────────────────────────────────────────────
